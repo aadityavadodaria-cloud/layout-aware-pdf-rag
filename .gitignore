@@ -1,0 +1,10 @@
+.venv*/
+__pycache__/
+*.py[cod]
+data/
+*.pdf
+.env*
+.streamlit/secrets.toml
+benchmark_output/
+private_eval/
+tmp/

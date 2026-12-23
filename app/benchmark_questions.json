@@ -1,0 +1,22 @@
+[
+  {
+    "id": "demo-01",
+    "source": "example.pdf",
+    "category": "lookup",
+    "question": "When does the workshop start?",
+    "answerable": true,
+    "reference": "10 AM",
+    "required": [
+      [
+        "\\b10(?::00)?\\s*a\\.?m\\b"
+      ]
+    ],
+    "forbidden": [],
+    "evidence": [
+      "The workshop starts at 10 AM"
+    ],
+    "pages": [
+      1
+    ]
+  }
+]
